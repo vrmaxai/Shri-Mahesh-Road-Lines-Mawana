@@ -54,13 +54,13 @@ const CLIENT_CONFIG = {
   logoInitials: "SM",
   // TODO: yahan client ka asli Google write-review link / Place ID replace kar sakte hain
   googleReviewUrl:
-    "https://search.google.com/local/writereview?placeid=REPLACE_WITH_CLIENT_PLACE_ID",
+    "https://search.google.com/local/writereview?placeid=ChIJxQdPaip3DDkRYvITAjm26tM",
   mapsDirectionUrl:
     "https://www.google.com/maps/dir/?api=1&destination=Shri+Mahesh+Road+Lines+Mawana+Behind+Police+Station+Uttar+Pradesh+250401",
   // 8 Quick Actions (4 upar: Call, WhatsApp, Save Contact, Directions | niche active social links)
   instagramUrl: "",
   facebookUrl: "",
-  websiteUrl: "",
+  websiteUrl: "https://shri-mahesh-road-lines.grexa.site/",
   googlePageUrl:
     "https://www.google.com/maps/search/?api=1&query=Shri+Mahesh+Road+Lines+Mawana+Uttar+Pradesh+250401",
   agencyName: "VR Max AI",
